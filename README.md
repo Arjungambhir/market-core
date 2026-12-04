@@ -4,6 +4,8 @@ In-memory CLI marketplace written in Java 21 LTS using Maven and the Java standa
 
 See [PROBLEM_UNDERSTANDING.md](PROBLEM_UNDERSTANDING.md) for requirement notes, command specs, and edge-case assumptions.
 
+Repository: https://github.com/Arjungambhir/market-core
+
 ## Prerequisites
 
 - Java 21 LTS (`--release 21`) - https://adoptium.net/temurin/releases/?version=21
